@@ -1,0 +1,6 @@
+numpy
+keystone-engine
+capstone
+pillow
+# only needed to rebuild the packaged exe
+pyinstaller

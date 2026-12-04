@@ -1,0 +1,6 @@
+{
+  "chars": {
+    "h1.6": {"up": 0.08, "along": -0.55, "side": 0.0, "fov": 110.0, "fov_on": true, "lead": 1.0},
+    "h2.0": {"up": 0.02, "along": -0.54, "side": 0.0, "fov": 115.0, "fov_on": true, "lead": 1.0}
+  }
+}

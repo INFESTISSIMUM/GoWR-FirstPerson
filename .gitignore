@@ -1,0 +1,18 @@
+# build output - the exe is attached to GitHub Releases instead
+build/*
+!build/GoWR-FirstPerson.spec
+dist/
+*.zip
+*.exe
+
+# diagnostic recordings: screenshots and copies of the game's memory - never commit
+dumps/*
+!dumps/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+
+# local settings
+state.json
+*.tmp
